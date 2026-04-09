@@ -21,3 +21,13 @@ This project analyzes IT service ticket data to identify trends, performance met
 - Dataset (Excel)
 - Analysis Report
 - Presentation
+- 
+## 📂 Project Files
+
+Due to file size limitations, project files are available here:
+
+🔗 Dataset & Excel Dashboard: ## 📂 Project Files
+
+Due to file size limitations, project files are available here:
+
+🔗 Dataset & Excel Analysis Dashboard: https://drive.google.com/drive/folders/1pJscf6NQtS0q-s-iOz4g4Cz01KXYxIRf?usp=sharing
